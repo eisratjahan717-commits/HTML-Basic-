@@ -1,0 +1,10 @@
+ (What is HTML?): It stands for HyperText Markup Language. It is the standard language used to create the structure of web pages.HTML Structure: Every HTML document starts with a basic skeleton:html<!DOCTYPE html>
+<html>
+<head>
+    <title>Page Title</title>
+</head>
+<body>
+    <!-- Content goes here -->
+</body>
+</html>
+Tags & Attributes: Tags (like <h1>) define elements, while attributes (like src in <img>) provide extra information about them.Common Elements:Headings: <h1> (largest) to <h6> (smallest).Paragraph: <p> for blocks of text.Line Break: <br> to start a new line.Horizontal Line: <hr> to create a divider.Text Formatting:<b>: Bold<i>: Italic<u>: Underline<sup>: Superscript (e.g., \(x^{2}\))<sub>: Subscript (e.g., \(H_{2}O\))
